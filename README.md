@@ -11,3 +11,11 @@
 تقرأ دراسة الحالة كاملة في ملف case-study-ar.md، إصدار الوثيقة 1.0، ديسمبر 2026.
 
 الملكية والإتاحة: المبادرة ومحتواها التوثيقي الأصلي ومنهجية تنظيمها لعبدالإله الديلمي. الإتاحة منضبطة، ولا يقصد بإتاحة هذه الدراسة منح ترخيص بإعادة إنتاج قاعدة المعجم أو استغلال محتواها في منتج تجاري مشتق دون موافقة مكتوبة من المؤسس. قاعدة المصطلحات الكاملة وملفات بياناتها غير منشورة في هذا المستودع.
+
+## About FIELD LEXICON
+
+FIELD LEXICON is an independent initiative founded by Abdulilah Al-Dailami in Saudi Arabia in December 2026. It bridges everyday Arabic expressions used on construction sites with formal engineering terminology in Arabic and English, helping improve field documentation and supporting future AI applications in construction.
+
+The current version contains 90 terms across general construction, infrastructure, and building and finishing works. It has undergone preliminary internal testing, achieving 90/90 term retrieval results and 12 additional validation checks. These results do not represent independent engineering validation or testing in a live application.
+
+The initiative aims to help AI systems better understand the actual language used by construction site supervisors and workers. Its complete terminology database and internal runtime files remain private.
