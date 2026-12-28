@@ -19,3 +19,5 @@ FIELD LEXICON is an independent initiative founded by Abdulilah Al-Dailami in Sa
 The current version contains 90 terms across general construction, infrastructure, and building and finishing works. It has undergone preliminary internal testing, achieving 90/90 term retrieval results and 12 additional validation checks. These results do not represent independent engineering validation or testing in a live application.
 
 The initiative aims to help AI systems better understand the actual language used by construction site supervisors and workers. Its complete terminology database and internal runtime files remain private.
+
+DOI: [https://doi.org/10.5281/zenodo.25700623](https://doi.org/10.5281/zenodo.25700623) | Zenodo: [https://zenodo.org/records/25700623](https://zenodo.org/records/25700623)
