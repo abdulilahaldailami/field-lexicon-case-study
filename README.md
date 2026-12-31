@@ -21,3 +21,29 @@ The current version contains 90 terms across general construction, infrastructur
 The initiative aims to help AI systems better understand the actual language used by construction site supervisors and workers. Its complete terminology database and internal runtime files remain private.
 
 DOI: [https://doi.org/10.5281/zenodo.25700623](https://doi.org/10.5281/zenodo.25700623) | Zenodo: [https://zenodo.org/records/25700623](https://zenodo.org/records/25700623)
+
+## أمثلة من المعجم | Lexicon Examples
+
+توضح الأمثلة التالية كيفية تحويل كلام الموقع العامي إلى مصطلح هندسي وصياغة مهنية مناسبة لتقارير الإشراف والمراقبة:
+
+| كلام الموقع العامي (المدخل) | المصطلح الهندسي | الصياغة المهنية (المخرج) |
+|---|---|---|
+| «الحيط مايل شوية» | انحراف عن الرأسية (Out-of-plumb) | لوحظ انحراف عن الرأسية في الجدار؛ يلزم التحقق من مقدار الانحراف ومقارنته بحدود القبول المعتمدة قبل استكمال الأعمال التالية. |
+| «الخرسانة نشفت بسرعة وظهرت شقوق شعرية» | تشققات الانكماش اللدن (Plastic shrinkage cracks) | ظهرت تشققات شعرية سطحية متوافقة مع الانكماش اللدن نتيجة فقدان الرطوبة المبكر؛ يلزم تقييم عمق التشققات ومراجعة إجراءات المعالجة والرش بالماء. |
+| «الماسورة بتسرّب عند الوصلة» | تسرب من وصلة أنابيب (Pipe joint leakage) | رُصد تسرب من وصلة الأنابيب؛ يلزم إيقاف التسرب وإعادة إحكام الوصلة أو استبدال عنصر الإحكام، ثم إجراء اختبار للتأكد من سلامة التوصيل. |
+
+## الكلمات المفتاحية | Keywords
+
+**العربية:** معجم الميدان، عامية مواقع الإنشاءات، المصطلحات الهندسية، الإشراف على المواقع، مراقبة الإنشاءات، التوثيق الميداني، تقارير الإشراف، الذكاء الاصطناعي في الإنشاءات، معالجة اللغة العربية، لغة البناء العربية.
+
+**English:** FIELD LEXICON, Arabic construction site language, engineering terminology, site supervision, construction inspection, field documentation, supervision reports, AI in construction, Arabic natural language processing, AI lexicon.
+
+## الروابط | Links
+
+- DOI: [10.5281/zenodo.25700623](https://doi.org/10.5281/zenodo.25700623)
+- موقع ديلمي تك (Dailami Tech): [https://abdulilah-dailami.floot.app](https://abdulilah-dailami.floot.app)
+- المدونة: [https://dylmi.blogspot.com](https://dylmi.blogspot.com)
+- ORCID: [https://orcid.org/0009-0003-8297-3817](https://orcid.org/0009-0003-8297-3817)
+- LinkedIn: [https://www.linkedin.com/in/dylmi77](https://www.linkedin.com/in/dylmi77)
+
+© Abdulilah Al-Dailami. All rights reserved.
